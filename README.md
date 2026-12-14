@@ -17,8 +17,8 @@ Because the source file contains URLs only, tweet body text is cached separately
 Generated review result:
 
 - `posts_review.json`
-- Detected unique posts: 127
-- Cached tweet texts: 126
+- Detected unique posts: 131
+- Cached tweet texts: 131
 - Manual tweet text overrides: 3
 - URL-only fallbacks: 0
 

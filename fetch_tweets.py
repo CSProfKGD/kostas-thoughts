@@ -23,6 +23,10 @@ ADDITIONAL_TWEET_URLS = [
     "https://x.com/CSProfKGD/status/2068401977088774448?s=20",
     "https://x.com/CSProfKGD/status/2068243455063580764?s=20",
     "https://x.com/CSProfKGD/status/2079525120666726890?s=20",
+    "https://x.com/CSProfKGD/status/2080750910297272632?s=20",
+    "https://x.com/CSProfKGD/status/2132128704734400568?s=20",
+    "https://x.com/CSProfKGD/status/2131175168479220097?s=20",
+    "https://x.com/CSProfKGD/status/2132208492111114495?s=20",
 ]
 
 

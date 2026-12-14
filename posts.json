@@ -1,7 +1,7 @@
 {
   "source": "kostas thoughts.txt",
-  "generated_at": "2026-07-21T11:59:48+00:00",
-  "post_count": 127,
+  "generated_at": "2026-12-14T19:35:07+00:00",
+  "post_count": 131,
   "notes": [
     "Input was treated as read-only.",
     "Posts were split on blank-line-separated blocks.",
@@ -1278,6 +1278,46 @@
       "title": "Why does loving teaching matter in an academic job?",
       "summary_question": "Why does loving teaching matter in an academic job?",
       "topic": "Teaching & Presentations",
+      "subtopic": null
+    },
+    {
+      "id": "2080750910297272632",
+      "date": "2026-07-24",
+      "text": "#KostasThoughts: Papers have become much less frustrating to read now that we have LLMs to decipher poorly written passages.",
+      "url": "https://x.com/CSProfKGD/status/2080750910297272632?s=20",
+      "title": "How can LLMs make poorly written papers less frustrating to read?",
+      "summary_question": "How can LLMs make poorly written papers less frustrating to read?",
+      "topic": "AI & Tools",
+      "subtopic": null
+    },
+    {
+      "id": "2132128704734400568",
+      "date": "2026-12-13",
+      "text": "#KostasThoughts: Many students are in a rush to get the marks and the research papers, and forget that the very purpose of their schooling is training. The struggle is part of the training!",
+      "url": "https://x.com/CSProfKGD/status/2132128704734400568?s=20",
+      "title": "Why is struggle part of a student’s training?",
+      "summary_question": "Why is struggle part of a student’s training?",
+      "topic": "Mentoring & Students",
+      "subtopic": null
+    },
+    {
+      "id": "2131175168479220097",
+      "date": "2026-12-10",
+      "text": "#NeurIPS2026 thoughts: If you’re not willing to discuss what you’re working on, even at a high level (or simply where you work), don’t bother approaching others to ask them the same question. You come off very badly when you respond with “I can’t say,” no matter how broadly you smile 😉",
+      "url": "https://x.com/CSProfKGD/status/2131175168479220097?s=20",
+      "title": "Why should conference conversations be reciprocal?",
+      "summary_question": "Why should conference conversations be reciprocal?",
+      "topic": "Peer Review & Conferences",
+      "subtopic": null
+    },
+    {
+      "id": "2132208492111114495",
+      "date": "2026-12-13",
+      "text": "The “PhD vs. Industry in AI” debate is raging on my feed. Techniques come and go. A PhD is about learning how to frame research problems, identify opportunities, and develop the independence to pursue them.",
+      "url": "https://x.com/CSProfKGD/status/2132208492111114495?s=20",
+      "title": "What does a PhD teach beyond current AI techniques?",
+      "summary_question": "What does a PhD teach beyond current AI techniques?",
+      "topic": "Career",
       "subtopic": null
     }
   ]

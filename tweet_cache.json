@@ -1,6 +1,6 @@
 {
   "source": "kostas thoughts.txt",
-  "fetched_count": 126,
+  "fetched_count": 131,
   "error_count": 0,
   "tweets": {
     "2064741250062746029": {
@@ -883,6 +883,41 @@
       "author_name": "Kosta Derpanis (sabbatical in Zurich)",
       "author_url": "https://x.com/CSProfKGD",
       "text": "#KostasKeynoteLessons: Still curious about the \"Keynote magic\" behind my slides?\n\nCheck out the full Keynote source files for my lectures on\n\nFlow Matching \nGaussian Splatting\nTransformers\n\nGrab the files in the thread and feel free to remix.",
+      "html": null
+    },
+    "2079525120666726890": {
+      "url": "https://x.com/CSProfKGD/status/2079525120666726890?s=20",
+      "author_name": "Kosta Derpanis (sabbatical in Zurich)",
+      "author_url": "https://x.com/CSProfKGD",
+      "text": "Someone recently said to me, “You obviously really love teaching.”\n\nI replied, “It would really suck to hate one-third of your job.”",
+      "html": null
+    },
+    "2080750910297272632": {
+      "url": "https://x.com/CSProfKGD/status/2080750910297272632?s=20",
+      "author_name": "Kosta Derpanis (sabbatical in Zurich)",
+      "author_url": "https://x.com/CSProfKGD",
+      "text": "#KostasThoughts: Papers have become much less frustrating to read now that we have LLMs to decipher poorly written passages.",
+      "html": null
+    },
+    "2132128704734400568": {
+      "url": "https://x.com/CSProfKGD/status/2132128704734400568?s=20",
+      "author_name": "Kosta Derpanis",
+      "author_url": "https://x.com/CSProfKGD",
+      "text": "#KostasThoughts: Many students are in a rush to get the marks and the research papers, and forget that the very purpose of their schooling is training. The struggle is part of the training!",
+      "html": null
+    },
+    "2131175168479220097": {
+      "url": "https://x.com/CSProfKGD/status/2131175168479220097?s=20",
+      "author_name": "Kosta Derpanis",
+      "author_url": "https://x.com/CSProfKGD",
+      "text": "#NeurIPS2026 thoughts: If you’re not willing to discuss what you’re working on, even at a high level (or simply where you work), don’t bother approaching others to ask them the same question. You come off very badly when you respond with “I can’t say,” no matter how broadly you smile 😉",
+      "html": null
+    },
+    "2132208492111114495": {
+      "url": "https://x.com/CSProfKGD/status/2132208492111114495?s=20",
+      "author_name": "Kosta Derpanis",
+      "author_url": "https://x.com/CSProfKGD",
+      "text": "The “PhD vs. Industry in AI” debate is raging on my feed. Techniques come and go. A PhD is about learning how to frame research problems, identify opportunities, and develop the independence to pursue them.",
       "html": null
     }
   },

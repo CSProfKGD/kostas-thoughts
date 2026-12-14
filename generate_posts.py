@@ -23,8 +23,16 @@ ADDITIONAL_TWEET_URLS = [
     "https://x.com/CSProfKGD/status/2068401977088774448?s=20",
     "https://x.com/CSProfKGD/status/2068243455063580764?s=20",
     "https://x.com/CSProfKGD/status/2079525120666726890?s=20",
+    "https://x.com/CSProfKGD/status/2080750910297272632?s=20",
+    "https://x.com/CSProfKGD/status/2132128704734400568?s=20",
+    "https://x.com/CSProfKGD/status/2131175168479220097?s=20",
+    "https://x.com/CSProfKGD/status/2132208492111114495?s=20",
 ]
 QUESTION_OVERRIDES = {
+    "2132128704734400568": "Why is struggle part of a student’s training?",
+    "2131175168479220097": "Why should conference conversations be reciprocal?",
+    "2132208492111114495": "What does a PhD teach beyond current AI techniques?",
+    "2080750910297272632": "How can LLMs make poorly written papers less frustrating to read?",
     "2079525120666726890": "Why does loving teaching matter in an academic job?",
     "2069423541200552231": "What is the supervisor’s role beyond funding and mentoring?",
     "2068401977088774448": "How can review transparency improve computer vision peer review?",
@@ -89,6 +97,10 @@ QUESTION_OVERRIDES = {
     "1471158646847516674": "How can academic Twitter enrich teaching?",
 }
 TOPIC_OVERRIDES = {
+    "2132128704734400568": "Mentoring & Students",
+    "2131175168479220097": "Peer Review & Conferences",
+    "2132208492111114495": "Career",
+    "2080750910297272632": "AI & Tools",
     "2079525120666726890": "Teaching & Presentations",
     "2069423541200552231": "Mentoring & Students",
     "2068401977088774448": "Peer Review & Conferences",
