@@ -341,7 +341,8 @@ select:focus,
 }
 
 .post-card.is-collapsible:not(.is-expanded) .post-body::after {
-  background: linear-gradient(180deg, rgba(255, 253, 248, 0), var(--paper));
+  background: var(--paper);
+  mask-image: linear-gradient(180deg, transparent, #000);
   bottom: 0;
   content: "";
   height: 2.8rem;
@@ -349,10 +350,6 @@ select:focus,
   pointer-events: none;
   position: absolute;
   right: 0;
-}
-
-:root[data-theme="dark"] .post-card.is-collapsible:not(.is-expanded) .post-body::after {
-  background: linear-gradient(180deg, rgba(34, 36, 40, 0), var(--paper));
 }
 
 .post-text {
@@ -459,6 +456,24 @@ select:focus,
 
   .post-card {
     padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Keep every painted part of the theme in sync, including the text fade. */
+  :where(body, a, .theme-toggle, .count-pill, .hero, .hero p, .profile,
+    .profile-photo, .profile-kicker, .profile p, .search-wrap, .select-wrap,
+    input, select, .topic-button, .results-summary,
+    .topic-heading, .topic-heading span, .post-list, .post-card, .question-link,
+    .post-date, .post-text, .read-toggle, .post-meta,
+    .topic-tag, .empty, .footer),
+  input::placeholder,
+  .post-body::after {
+    transition:
+      background-color 480ms cubic-bezier(0.4, 0, 0.2, 1),
+      color 480ms cubic-bezier(0.4, 0, 0.2, 1),
+      border-color 480ms cubic-bezier(0.4, 0, 0.2, 1),
+      box-shadow 480ms cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
